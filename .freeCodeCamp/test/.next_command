@@ -252,3 +252,4 @@ help
 ./countdown.sh q
 ./countdown.sh 1
 ./countdown.sh 10
+help
