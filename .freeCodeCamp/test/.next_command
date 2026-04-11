@@ -212,3 +212,5 @@ help
 help [[expression]]
 help expression
 help [[ expression ]]
+__vsc_prompt_cmd_original
+help test
