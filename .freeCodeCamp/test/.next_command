@@ -193,3 +193,4 @@ man echo
 __vsc_prompt_cmd_original
 touch contdown.sh
 touch countdown.sh
+chmod +x countdown.sh
