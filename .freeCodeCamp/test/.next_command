@@ -294,3 +294,7 @@ echo $I
 J=$(( I-6 ))
 echo J
 echo $J
+__vsc_prompt_cmd_original
+__vsc_prompt_cmd_original
+echo J bingo.sh countdown.sh notes.txt questionnaire.sh 5 + 25
+echo $(( J bingo.sh countdown.sh notes.txt questionnaire.sh 5 + 25 ))
