@@ -227,3 +227,16 @@ ls --color=auto -y
 help test
 [[ -a countdown.sh ]]
 [[ -a bad_file.txt ]]
+ls --color=auto -l
+help test
+__vsc_prompt_cmd_original
+__vsc_prompt_cmd_original
+help test
+-x countdown.sh
+-x countdown..sh
+-x countdown.sh
+-X countdown.sh
+-s countdown.sh
+ls --color=auto -s countdown.sh
+ls --color=auto -x countdown.sh
+[[ -x countdown.sh ]]
