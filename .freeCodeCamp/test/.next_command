@@ -240,3 +240,5 @@ help test
 ls --color=auto -s countdown.sh
 ls --color=auto -x countdown.sh
 [[ -x countdown.sh ]]
+help [[expression]]
+help [[
