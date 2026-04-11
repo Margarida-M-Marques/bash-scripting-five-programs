@@ -209,3 +209,6 @@ help if
 help lt
 help if
 help
+help [[expression]]
+help expression
+help [[ expression ]]
