@@ -405,3 +405,5 @@ chmod +x fortune.sh
 ./fortune.sh
 ARR=("a" "b" "c")
 echo ${ARR[1]}
+cho ${ARR[@]}
+echo ${ARR[@]}
