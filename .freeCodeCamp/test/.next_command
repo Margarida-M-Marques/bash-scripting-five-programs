@@ -407,3 +407,4 @@ ARR=("a" "b" "c")
 echo ${ARR[1]}
 cho ${ARR[@]}
 echo ${ARR[@]}
+declare -p ARR
