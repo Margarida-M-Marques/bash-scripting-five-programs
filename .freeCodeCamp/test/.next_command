@@ -491,3 +491,5 @@ __vsc_original_prompt_command=${PROMPT_COMMAND:-}
 ./fortune.sh
 touch five.sh
 chmod +x five.sh
+./touch.sh
+./five.sh
