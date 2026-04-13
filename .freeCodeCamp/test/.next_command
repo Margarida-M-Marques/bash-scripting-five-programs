@@ -426,3 +426,4 @@ __vsc_prompt_cmd_original
 help [[
 [[ -n hello ]]
 [[ hello == hello ]]
+[[ hello == world ]]
