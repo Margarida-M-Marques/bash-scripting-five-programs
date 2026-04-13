@@ -439,3 +439,5 @@ __vsc_prompt_cmd_original
 [[ $VAR == hello ]]
 [[ $VAR == "hello world" ]]
 [[ $VAR =~ \?$ ]]
+__vsc_prompt_cmd_original
+[[ test? =~ \?$ ]]
