@@ -505,3 +505,4 @@ type bash
 type psql
 __vsc_prompt_cmd_original
 type ./five.sh
+exit
